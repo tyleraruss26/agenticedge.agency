@@ -7,11 +7,11 @@ Unlike traditional automation, AgenticEdge uses **LLM-powered agents**, structur
 
 ---
 
-## What AgenticEdge Does
+## Repository scope
 
-AgenticEdge turns fragmented documents, emails, and requests into **actionable outcomes** using a modular, multi-agent architecture.
+This public repository holds the AgenticEdge overview, architecture notes, and Pages domain configuration. See [the engineering design notes](CODEX.md) for the proposed architecture.
 
-Core capabilities include:
+## Proposed use cases
 
 - 📦 **Logistics & Air Cargo Automation**
   - Charter quote normalization
@@ -43,7 +43,7 @@ Core capabilities include:
 
 ## Core Architecture
 
-AgenticEdge follows a **retrieval-first, guarded, multi-agent design** where each decision is policy-scored, confidence-rated, and audit-traceable before action execution.
+The proposed design uses retrieval, policy checks, confidence scoring, and audit logs before an agent can take action.
 
 ### Implementation and Continuous Monitoring
 
@@ -80,10 +80,3 @@ After pilots demonstrate value, establish an internal **AI Center of Excellence 
 
 A key goal in this stage is creating **composable prompt chains**, where outputs from one agent become validated inputs for downstream agents—forming a coordinated multi-agent workflow aligned to real organizational structures.
 
----
-
-## Future Outlook: The Agentic Economy
-
-The shift toward an agentic economy will accelerate adoption of **Multi-Agent Systems (MAS)**, where specialized agents (for example, Revenue, Procurement, and Compliance agents) collaborate across complex business outcomes.
-
-Industry projections suggest that within the next three years, up to **90% of B2B purchases** may be handled by autonomous procurement flows. Organizations that successfully encode business logic, governance, and escalation pathways into these systems will gain a durable advantage in scalability, resilience, and speed—reshaping the competitive landscape of the 21st century.
