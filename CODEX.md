@@ -2,15 +2,7 @@
 
 ## 0. Purpose of This Repository
 
-This repository implements AgenticEdge, a production-grade agentic AI platform that deploys autonomous, policy-governed agents using Model Context Protocol (MCP) connectors.
-
-The system enables AI agents to:
-- Read real business context (calendar, email, docs, CRM)
-- Reason with policies and thresholds
-- Take real actions safely
-- Log, audit, and learn continuously
-
-This is not a chatbot repo. This is an agent runtime and orchestration system.
+This document describes a proposed AgenticEdge runtime using Model Context Protocol (MCP) connectors. The default branch contains public documentation and Pages domain configuration. Treat the sections below as design guidance for a future implementation.
 
 ---
 
@@ -42,7 +34,7 @@ Codex MUST follow these principles at all times:
 
 ---
 
-## 2. Repository Structure (Authoritative)
+## 2. Proposed Runtime Structure
 
 Codex MUST respect and extend this structure:
 
